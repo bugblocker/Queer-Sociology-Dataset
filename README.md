@@ -94,6 +94,7 @@ Email: mislangmaia@gmail.com 
 | What data repository?  | Name of repository where data were deposited.  |
 | DOI of Cited Data Paper   | Stable link to locate cited data paper.  |
 | Funding Source   | Financial contributors and supporters who were explicitly cited in corresponding journal article. Information found in acknowledgements, appreciation and introductory notes, and funding statement sections. Terms and definitions are included further down in this document in a table: “Funding Terminology.” |
+<br>
 
 ### Data Deposit Terminology
 | Code  | Definition    | Credit |
@@ -107,6 +108,7 @@ Email: mislangmaia@gmail.com 
 | Upon Request | Statement says that the author or other individual of group must be contacted to access data | Federer, et al (2018) | 
 | Missing Data | Data are not available, no data availability statement | Local term | 
 | Data Without Statement | Data is included within the “Supplementary Information” section but no statement is made | Local term | 
+<br>
 
 ### Methodology Terminology
 | Term  | Definition | 
@@ -125,6 +127,7 @@ Email: mislangmaia@gmail.com 
 | Statistical Analysis | Data collected from various outputs and analyzed by frequency and other quantitative methods |
 | Surveys | Data collected via surveys that do not fall under any of the survey categories previously mentioned |
 | Quantitative Surveys | Data collected via survey that includes only numerical values |
+<br>
 
 ### Funding Terminology
 Commas separate multiple funding sources
