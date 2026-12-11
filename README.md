@@ -94,5 +94,18 @@ Email: mislangmaia@gmail.com 
 | DOI of Cited Data Paper   | Stable link to locate cited data paper.  |
 | Funding Source   | Financial contributors and supporters who were explicitly cited in corresponding journal article. Information found in acknowledgements, appreciation and introductory notes, and funding statement sections. |
 
+### Data Deposit Terminology
+| Code  | Definition    | Credit |
+| ------------- | ------------- | ------------- |
+| Access Restricted | Statement mentions ethical, legal, or privacy restrictions, or the data are owned by a third party that restricts access | Federer, et al (2018) | 
+| Combination | Statement mentions more than one mechanism for sharing | Federer, et al (2018) | 
+| In Paper and SI | Statement indicates data are reported in both paper and Supplemental Information | Federer, et al (2018) | 
+| N/A | Statement includes some boilerplate text but also adds N/A or Not Applicable | Federer, et al (2018) | 
+| Other | Statement does not fit any of the nine categories | Federer, et al (2018) | 
+| Repository | Statement names a publicly accessible location where the data are available, such as a repository or a website | Federer, et al (2018) | 
+| Upon Request | Statement says that the author or other individual of group must be contacted to access data | Federer, et al (2018) | 
+| Missing Data | Data are not available, no data availability statement | Local term | 
+| Data Without Statement | Data is included within the “Supplementary Information” section but no statement is made | Local term | 
+
 ### User Guidance 
 Hopefully our dataset can be useful to researchers looking into the data practices within the sociology field (specifically those focusing on queer studies) and those outside it with curious minds.
