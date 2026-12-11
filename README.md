@@ -1,6 +1,4 @@
 # Queer-Sociology-Dataset
-<br>
-<br>
 
 **Title of Dataset**: Queer Sociology
 <br>
@@ -9,7 +7,6 @@
 **Subfield**: LGBTQIA+
 <br>
 <br>
-
 **Version** 1.0
 <br>
 **Date**: 2026-12-11
@@ -22,36 +19,35 @@
 <br>
 <br>
 
-**Project Description**
+## **Project Description**
 Our dataset explores academic sociological research on queer communities. Our goals for this project were to map the queer sociological landscape, gain exposure to the wide range of sociological research methodologies, and gain an understanding for data reuse, management, and accessibility within the social sciences and humanities. This dataset was curated as an assignment for INF STD 262 Data Management and Practice through UCLA’s department of Library and Information Sciences in the 2026 Fall quarter. We hope that this will help future users who are interested in gaining familiarity with the range of queer studies within sociology. 
 <br>
 
-**Selecting Articles**
+## **Selecting Articles**
 Articles were selected from sociology journals available through UCLA’s library database. We did not limit journals in order to minimize chances of article duplication. Listed in order of most used journals: Journal of Marriage and Family, Gender & Society, American Sociological Review, Sociology Compass, Social Forces, Journal of Sociology, Frontiers in Sociology, European Sociological Review, Population and Development Review, American Journal of Sociology, and 17 other journals which were referenced once. We used search terms such as “Queer,” “LGBTQ+,” “Gay,” “Gender non conforming,” “Polyamory,” “Bisexual,” and “Dyke.” 
 <br>
 
-**Cleaning and Standardizing Data**
+## **Cleaning and Standardizing Data**
 To build our dataset, we copied information provided in online publications. Titles, authors, journal names, publication dates, and DOI’s were easy to input in our spreadsheet, but open ended categories such as the “Data Collected,” “Data Deposited,” and “Funding Source” were more difficult and required a series of standardization attempts. Throughout our cleaning measures we decided to keep terms in Title case and plural whenever possible.
 <br>
 <br>
 
-**“Data Collected”**
+### **“Data Collected”**
 We first copied language used to describe methodologies. We summarized methodological patterns after collecting a bulk of our journal entries. Articles which       used mixed-methods often stated the specific methodologies, but for standardization sake we used “Mixed Methods” to refer to this in a more generalized way.        We decided to use more generalized terminologies in order to succinctly categorize methodologies without confusing users and dataset creators.
 <br>
 
-**“Funding Sources”**
+### **“Funding Sources”**
 Originally we copied funding statements into our “Funding Sources” column, but the complexity of funding sources and types made it difficult to interact with       and analyze data and funding practices. We decided to consolidate different countries' government grants into “Government Grants” and funding from various          higher education institutional funding into “University Funding.” We also decided to include the exact names of institutions which provided funding to stress       the importance of the various funders within the field.
 <br>
 
- **“Data Deposit”**
+### **“Data Deposit”**
  Data cleaning was performed continuously and cyclically over the project lifespan. We created copies of our spreadsheet each time we honed in our terms in          order to preserve and track draft versions. Terminology was decided through group discussion and agreements, prioritizing ease and accessibility when               referring to the spreadsheet over an in-depth understanding of individual articles. 
 <br>
 <br>
+</p>
 
 
-**Author/Principal Co-investigator Information:**
-<br>
-
+## **Author/Principal Co-investigator Information:**
 Name: Caroline Alfonso
 <br>
 ORCID: https://orcid.org/0009-0008-3341-6105 
@@ -61,7 +57,6 @@ Institution: University of California, Los Angeles
 Email: carolinemalfonso@gmail.com 
 <br>
 <br>
-
 Name: Amanda Clark
 <br>
 ORCID: https://orcid.org/0009-0007-4607-4530 
@@ -71,7 +66,6 @@ Institution: University of California, Los Angeles (UCLA)
 Email: clarkamandat@gmail.com 
 <br>
 <br>
-
 Name: Maia Michelle Jardenil Mislang
 <br>
 ORCID: https://orcid.org/0009-0002-7001-3117 
@@ -81,8 +75,6 @@ Institution: University of California, Los Angeles
 Email: mislangmaia@gmail.com 
 <br>
 <br>
-
-
 
 **Definitions of dataset columns & Short explanation of how your group agreed on what belonged in each column**
 <br>
