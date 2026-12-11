@@ -7,9 +7,14 @@
 
 Version 1.0
 **Date**: 2026-12-11
+<br>
 **Geographic location of data collection:** Los Angeles, California, USA
+<br>
 **Funding:** Authors did not receive funding for this dataset.
+<br>
 **License:** CC0 1.0 Universal. For more information please see https://creativecommons.org/publicdomain/zero/1.0/ 
+<br>
+<br>
 
 **Project Description**
 Our dataset explores academic sociological research on queer communities. Our goals for this project were to map the queer sociological landscape, gain exposure to the wide range of sociological research methodologies, and gain an understanding for data reuse, management, and accessibility within the social sciences and humanities. This dataset was curated as an assignment for INF STD 262 Data Management and Practice through UCLA’s department of Library and Information Sciences in the 2026 Fall quarter. We hope that this will help future users who are interested in gaining familiarity with the range of queer studies within sociology. 
