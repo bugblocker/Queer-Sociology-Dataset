@@ -87,12 +87,12 @@ Email: mislangmaia@gmail.com 
 | Author |  Author(s) of corresponding article, copied format as seen in article (firstname lastname). Commas separate multiple authors.  |
 | Journal Name  | Journal which published corresponding article.  |
 | Publication Year  | The year the article was published. This excludes article submission date.  |
-| Data Collected  | Methodology data was collected based on descriptions in corresponding article. Variability in the way journal articles described their methodologies led to the creation of a controlled vocabulary for this dataset. Terms and definitions are displayed farther down in this document in a table: “Methodology Terminology.”  |
-| Data Deposited?  | Based strictly on information provided in “Data Availability Statements” in journals. Aside from two options, codes and descriptions have been borrowed from the following article: Federer, Lisa M., Christopher W. Belter, Douglas J. Joubert, et al. “Data Sharing in PLOS ONE: An Analysis of Data Availability Statements.” PloS One 13, no. 5 (2018): e0194768. https://doi.org/10.1371/journal.pone.0194768. Terms, descriptions, and sources are included later in this document in table: “Data Deposit Terminology.”  |
+| Data Collected  | Methodology data was collected based on descriptions in corresponding article. Variability in the way journal articles described their methodologies led to the creation of a controlled vocabulary for this dataset. Terms and definitions are included further down in this document in a table: “Methodology Terminology.”  |
+| Data Deposited?  | Based strictly on information provided in “Data Availability Statements” in journals. Aside from two options, codes and descriptions have been borrowed from the following article: Federer, Lisa M., Christopher W. Belter, Douglas J. Joubert, et al. “Data Sharing in PLOS ONE: An Analysis of Data Availability Statements.” PloS One 13, no. 5 (2018): e0194768. https://doi.org/10.1371/journal.pone.0194768. Terms, descriptions, and sources are included further down in this document in table: “Data Deposit Terminology.”  |
 | DOI/URL of Data Deposit   | DOI to locate data if data are deposited in another repository. |
 | What data repository?  | Name of repository where data were deposited.  |
 | DOI of Cited Data Paper   | Stable link to locate cited data paper.  |
-| Funding Source   | Financial contributors and supporters who were explicitly cited in corresponding journal article. Information found in acknowledgements, appreciation and introductory notes, and funding statement sections. |
+| Funding Source   | Financial contributors and supporters who were explicitly cited in corresponding journal article. Information found in acknowledgements, appreciation and introductory notes, and funding statement sections. Terms and definitions are included further down in this document in a table: “Funding Terminology.” |
 
 ### Data Deposit Terminology
 | Code  | Definition    | Credit |
@@ -106,6 +106,37 @@ Email: mislangmaia@gmail.com 
 | Upon Request | Statement says that the author or other individual of group must be contacted to access data | Federer, et al (2018) | 
 | Missing Data | Data are not available, no data availability statement | Local term | 
 | Data Without Statement | Data is included within the “Supplementary Information” section but no statement is made | Local term | 
+
+### Methodology Terminology
+| Term  | Definition | 
+| ------------- | ------------- |
+| Census Data | Data collected via national census (independent of country) | 
+| Conversational Interviews | Interviews conducted without a clear set of questions for all participants. Interviews were conducted allowing for a natural progression to occur. |
+| Civil Registry Data | Data collected from a Civil Registry | 
+| Film Analyses | Data collected by film interpretation |
+| Interviews | Data collected via interviews that do not fall under any of the interviews categories previously mentioned. | 
+| Literature Reviews | Data collected through analysis of previous scholarship |
+| Longitudinal Surveys | Data collected via surveys using longitudinal data |
+| Mixed Methods | Data collected via more than one method (e.g. longitudinal surveys, census data, literature reviews, etc.) |
+| Narrative Interviews | Interviews conducted with a narrative storyline (e.g., oral histories) |
+| National Surveys | Data collected via public national surveys aside from census reports| 
+| Semi-Structured Interviews |Interviews conducted with a mixture of multiple choice and open-ended questions, or had a set of questions and then allowed for a conversation to flow conversationally. |
+| Statistical Analysis | Data collected from various outputs and analyzed by frequency and other quantitative methods |
+| Surveys | Data collected via surveys that do not fall under any of the survey categories previously mentioned |
+| Quantitative Surveys | Data collected via survey that includes only numerical values |
+
+### Funding Terminology
+Commas separate multiple funding sources
+| Term  | Definition | 
+| ------------- | ------------- |
+|  Financial Support Received | Institutions explicitly shared in corresponding article, found in the “Funding” section. | 
+| Funding Undeclared | Funding information was not disclosed in the article. | 
+|  Government Grant | Funding was received from a grant from a national government (e.g., Spain, Canada, Australia). | 
+|  Government Grant | Funding was received from a grant from a national government (e.g., Spain, Canada, Australia). | 
+| No Financial Support Received | Funding section states that no funding was received to support the corresponding article. | 
+| University Funding | Funding was received from a collegiate level institution. | 
+| " " around funding statements copied from article  | This was done to reflect the importance of complex funding statements. Included specific funding and research programs. | 
+
 
 ### User Guidance 
 Hopefully our dataset can be useful to researchers looking into the data practices within the sociology field (specifically those focusing on queer studies) and those outside it with curious minds.
