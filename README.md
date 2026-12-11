@@ -76,7 +76,7 @@ Email: mislangmaia@gmail.com 
 <br>
 <br>
 
-**Definitions of dataset columns & Short explanation of how your group agreed on what belonged in each column**
+## Defining Terminology
 <br>
 ### Data Dictionary
 
