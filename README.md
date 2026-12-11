@@ -78,6 +78,7 @@ Email: mislangmaia@gmail.com 
 
 ## Defining Terminology
 <br>
+
 ### Data Dictionary
 
 | Term          | Definition    |
