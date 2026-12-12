@@ -136,7 +136,7 @@ Commas separate multiple funding sources
 |  Financial Support Received | Institutions explicitly shared in corresponding article, found in the “Funding” section. | 
 | Funding Undeclared | Funding information was not disclosed in the article. | 
 |  Government Grant | Funding was received from a grant from a national government (e.g., Spain, Canada, Australia). | 
-|  Government Grant | Funding was received from a grant from a national government (e.g., Spain, Canada, Australia). | 
+|  NIH Grant | Funding received from the NIH or one of its subsidiaries (e.g., National Institute on Aging (NIA), National Institute of Allergy and Infectious Diseases (NIAID), etc.)| 
 | No Financial Support Received | Funding section states that no funding was received to support the corresponding article. | 
 | University Funding | Funding was received from a collegiate level institution. | 
 | " " around funding statements copied from article  | This was done to reflect the importance of complex funding statements. Included specific funding and research programs. | 
