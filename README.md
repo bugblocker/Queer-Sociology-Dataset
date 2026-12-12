@@ -132,8 +132,7 @@ Email: mislangmaia@gmail.com 
 ### Funding Terminology
 Commas separate multiple funding sources
 | Term  | Definition | 
-| ------------- | ------------- |
-|  Financial Support Received | Institutions explicitly shared in corresponding article, found in the “Funding” section. | 
+| ------------- | ------------- | 
 | Funding Undeclared | Funding information was not disclosed in the article. | 
 |  Government Grant | Funding was received from a grant from a national government (e.g., Spain, Canada, Australia). | 
 |  NIH Grant | Funding received from the NIH or one of its subsidiaries (e.g., National Institute on Aging (NIA), National Institute of Allergy and Infectious Diseases (NIAID), etc.).| 
